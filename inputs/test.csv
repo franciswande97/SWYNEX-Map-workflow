@@ -1,0 +1,4 @@
+event_id,lead_id,segment,status,attempt
+EVENT-0025,LEAD-0025,Enterprise,open,1
+EVENT-0026,LEAD-0026,Small business,,2
+EVENT-0027,LEAD-0027,Enterprise,open,6

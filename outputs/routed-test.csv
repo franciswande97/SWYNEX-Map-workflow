@@ -1,0 +1,4 @@
+row_number,event_id,lead_id,segment,status,attempt,routing_state,owner_queue,validation_status,validation_errors
+1,EVENT-0025,LEAD-0025,Enterprise,open,1,ROUTED_ACTIVE,Enterprise AE Queue,PASS,
+2,EVENT-0026,LEAD-0026,Small business,,2,INVALID_INPUT,Data Hygiene / Dead-Letter Log,FAIL,empty_value:status
+3,EVENT-0027,LEAD-0027,Enterprise,open,6,INVALID_INPUT,Data Hygiene / Dead-Letter Log,FAIL,out_of_range:attempt=6
